@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- 🌱 I’m currently learning how to code with AI.
+- 🌱 I’m currently learning next.js.
 - ⚡ About me: I love videogames, cats and books. ♥
 
 ## My Skills
